@@ -308,8 +308,8 @@ body.page-work { overflow: hidden; height: 100svh; }
    SERVICES
    ===================================================================== */
 .services { padding: 100px var(--pad) 90px; min-height: 100svh; }
-.services__grid { margin-top: 119px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-.service__media { position: relative; aspect-ratio: 335 / 372; overflow: hidden; background: #f0f0f0; }
+.services__grid { margin-top: 119px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.service__media { position: relative; aspect-ratio: 1024 / 688; /* sama dengan rasio cover proyek */ overflow: hidden; background: #f0f0f0; }
 .service__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
 .service__media img.is-on { opacity: 1; }
 .service__title { margin-top: 12px; font-size: 16px; font-weight: 400; letter-spacing: -0.03em; line-height: 1.3; }
