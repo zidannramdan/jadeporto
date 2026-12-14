@@ -4,8 +4,8 @@
    menyentuh HTML/CSS/JS lain untuk mengganti konten.
 
    Gambar: boleh URL (https://...) atau path lokal, mis. "assets/img/foto.jpg".
-   File "assets/img/ph-*.jpg" adalah PLACEHOLDER (peta kontur) — ganti dengan
-   gambar proyek asli Anda bila sudah ada.
+   File "assets/img/proj-*.jpg" adalah ilustrasi still life (dibuat dengan
+   Higgsfield) — boleh diganti dengan dokumentasi proyek asli kapan saja.
    ===================================================================== */
 
 window.SITE = {
@@ -17,7 +17,7 @@ window.SITE = {
   timeZone: "Asia/Jakarta",       // jam di nav = jam Jakarta
   pageTitleSuffix: "Zidan Ramadan",
   description:
-    "Zidan Ramadan — GIS analyst turned AI prompt specialist and project manager in Jakarta. Maps, spatial analysis and AI.",
+    "Portfolio of Zidan Ramadan, a Jakarta-based prompt engineer with a background in GIS. Selected maps, AI workflows, product briefs and technical documentation.",
 
   /* ---------- Warna & tipografi ---------- */
   theme: {
@@ -58,21 +58,23 @@ window.SITE = {
     oncePerSession: true,
     duration: 2.2,
     items: [
+      { title: "CorrelActIQ Product Brochure", image: "assets/img/correlactiq-brief.jpg" },
       { title: "Jakarta Population Density", image: "assets/img/zr-population-density.jpg" },
       { title: "Jatiluhur & Cirata Dam 3D",  image: "assets/img/zr-hometown-microworld.jpg" },
       { title: "Jakarta Built-up Land",      image: "assets/img/zr-jakarta-built-up.jpg" },
-      { title: "Prompt Engineering Program", image: "assets/img/ph-prompt-program.jpg" },
-      { title: "Mangrove Monitoring",        image: "assets/img/ph-mangrove.jpg" }
+      { title: "Prompt Engineering Program", image: "assets/img/proj-prompt-engineering.jpg" },
+      { title: "Mangrove Monitoring",        image: "assets/img/proj-mangrove-monitoring.jpg" }
     ]
   },
 
   /* ---------- HOME (ring 3D) ---------- */
   home: {
-    lead: "GIS analyst turned AI prompt specialist, based in Jakarta. I make maps, manage products and design prompts that make AI useful.",
+    lead: "I’m Zidan, a prompt engineer in Jakarta with a background in GIS. I turn spatial data into maps and technical briefs into product stories.",
     scrollLabel: "[ Scroll ]",
-    tagline: "Maps, spatial analysis and AI",
+    tagline: "Prompt engineering, maps and product communication",
     year: "© 2026",
-    ring: ["jakarta-population-density", "prompt-engineering-program", "jatiluhur-cirata-3d",
+    ring: ["correlactiq-brochure", "jakarta-population-density", "prompt-engineering-program",
+           "maintenance-report-template", "jatiluhur-cirata-3d",
            "west-java-poverty-model", "jakarta-built-up-land", "mangrove-monitoring-batam",
            "security-product-suite", "socio-economic-status-map", "plantation-commodities",
            "rdtr-sidemen", "osm-route-ops"],
@@ -94,7 +96,7 @@ window.SITE = {
   about: {
     portrait: "assets/img/zr-portrait.jpg",
     portraitAlt: "Portrait of Zidan Ramadan",
-    lead: "I’m Zidan. I studied Geographic Information Science and spent my first years making maps, cleaning spatial data and teaching GIS. These days I design prompts and manage projects at SIBERINDO in Jakarta.",
+    lead: "I started in GIS, making maps and teaching cartography. At MAPID I worked with points of interest and satellite data to map social and economic patterns. Today I design prompts and manage projects at SIBERINDO in Jakarta. My recent work includes planning what a product brochure needs to explain, directing UI mockups and building report templates that field teams can fill in after an inspection.",
     // Setiap baris = array teks; teks terakhir tampil abu-abu (mis. tahun)
     groups: [
       { label: "Experience", rows: [
@@ -106,6 +108,11 @@ window.SITE = {
         ["Mangrove Rehabilitation", "BRGM", "2023"],
         ["Spatial Planning Team", "ATR/BPN", "2023"],
         ["Assistant Lecturer, Cartography", "UPI", "2022 to 2023"]
+      ]},
+      { label: "Recent work", rows: [
+        ["CorrelActIQ", "Product narrative and brochure direction", "2026"],
+        ["Maintenance reporting", "Inspection template and test appendices", "2026"],
+        ["VERIKA", "Archive concept, app mockups and presentation", "2026"]
       ]},
       { label: "Education", rows: [
         ["B.Sc. Geographic Information Science", "Universitas Pendidikan Indonesia", "2020 to 2024"]
@@ -124,6 +131,9 @@ window.SITE = {
   services: {
     title: "THINGS I’M GOOD AT",
     items: [
+      { title: "Product Communication & Technical Documentation", images: [
+        "assets/img/correlactiq-brief.jpg",
+        "assets/img/maintenance-report-brief.jpg"] },
       { title: "GIS & Cartography", images: [
         "assets/img/zr-population-density.jpg",
         "assets/img/zr-jakarta-built-up.jpg",
@@ -132,18 +142,18 @@ window.SITE = {
       { title: "Spatial Analysis & Remote Sensing", images: [
         "assets/img/zr-built-up-map.jpg",
         "assets/img/zr-population-ndbi.jpg",
-        "assets/img/ph-poverty-model.jpg",
-        "assets/img/ph-ses-map.jpg"] },
+        "assets/img/proj-west-java-poverty-model.jpg",
+        "assets/img/proj-socio-economic-status.jpg"] },
       { title: "AI Prompt Engineering", images: [
-        "assets/img/ph-prompt-program.jpg",
-        "assets/img/ph-ai-training.jpg",
-        "assets/img/ph-osm-ops.jpg",
-        "assets/img/ph-plantation.jpg"] },
+        "assets/img/proj-prompt-engineering.jpg",
+        "assets/img/proj-ai-language-training.jpg",
+        "assets/img/proj-security-product-suite.jpg",
+        "assets/img/proj-osm-route-ops.jpg"] },
       { title: "Project Management & Training", images: [
-        "assets/img/ph-security-suite.jpg",
-        "assets/img/ph-mangrove.jpg",
-        "assets/img/ph-rdtr-sidemen.jpg",
-        "assets/img/zr-population-2015.jpg"] }
+        "assets/img/proj-security-product-suite-2.jpg",
+        "assets/img/proj-mangrove-monitoring.jpg",
+        "assets/img/proj-rdtr-sidemen.jpg",
+        "assets/img/proj-plantation-commodities.jpg"] }
     ]
   },
 
@@ -183,6 +193,16 @@ window.SITE = {
      ---------------------------------------------------------------- */
   projects: [
     {
+      slug: "correlactiq-brochure", title: "CorrelActIQ Product Brochure", category: "Product communication", role: "Content structure, prompt design and visual direction", year: "2026",
+      summary: "How do you introduce an intelligence platform to an executive audience? I organised the English brochure around four questions: what the product does, which features matter, how the technology fits together and how a team would use it. I paired each page brief with a wireframe, then directed a second visual pass using a design reference. The deliverable was four separate landscape pages for review.",
+      cover: "assets/img/correlactiq-brief.jpg", coverAlt: "Editorial project card listing the four sections of the CorrelActIQ brochure", ratio: 1200 / 840, gallery: []
+    },
+    {
+      slug: "maintenance-report-template", title: "Maintenance Report Template", category: "Technical documentation", role: "Report structure and template adaptation", year: "2026",
+      summary: "A transformer maintenance team needed a Word report it could reuse after each visit. I adapted a reference report to the company’s identity, reserved spaces for inspection photos and organised the test forms and laboratory attachments. Staff can fill in the site details, add their own photographs and attach the results for that transformer.",
+      cover: "assets/img/maintenance-report-brief.jpg", coverAlt: "Editorial project card outlining the sections of a maintenance report", ratio: 1200 / 840, gallery: []
+    },
+    {
       slug: "jakarta-population-density", title: "Jakarta Population Density", category: "Cartography", role: "GIS analysis, cartography", year: "2023",
       summary: "Population density in DKI Jakarta from 2015 to 2018, read against the Normalized Difference Built-up Index. Density fell as built-up land shrank, showing how population and land use move together.",
       cover: "assets/img/zr-population-density.jpg", coverAlt: "Map of population density in DKI Jakarta, 2015 and 2018", ratio: 1280 / 904,
@@ -203,47 +223,56 @@ window.SITE = {
     {
       slug: "west-java-poverty-model", title: "West Java Poverty Model", category: "Spatial modelling", role: "GIS analyst", year: "2024",
       summary: "A spatial model of poverty in West Java built at MAPID from big data and remote sensing products, to show where support is needed most.",
-      cover: "assets/img/ph-poverty-model.jpg", coverAlt: "Contour pattern", ratio: 0.8, gallery: []
+      cover: "assets/img/proj-west-java-poverty-model.jpg", coverAlt: "Layered paper contour model in sage and cream", ratio: 0.8,
+      gallery: ["assets/img/proj-west-java-poverty-model-2.jpg"]
     },
     {
       slug: "socio-economic-status-map", title: "Socio-Economic Status Map", category: "Geodata", role: "GIS analyst", year: "2024",
       summary: "A GEODATA MAPID layer that presents socio-economic status across regions, built on more than 50,000 cleaned points of interest and modelled spatial data.",
-      cover: "assets/img/ph-ses-map.jpg", coverAlt: "Contour pattern", ratio: 0.8, gallery: []
+      cover: "assets/img/proj-socio-economic-status.jpg", coverAlt: "Grid of ceramic tiles graded from sand to terracotta", ratio: 0.8,
+      gallery: ["assets/img/proj-socio-economic-status-2.jpg"]
     },
     {
       slug: "plantation-commodities", title: "Plantation Commodities", category: "Thematic map", role: "GIS analyst, cartography", year: "2024",
       summary: "A thematic map of how plantation commodities are distributed across Indonesia, made at MAPID.",
-      cover: "assets/img/ph-plantation.jpg", coverAlt: "Contour pattern", ratio: 0.8, gallery: []
+      cover: "assets/img/proj-plantation-commodities.jpg", coverAlt: "Palm frond, coffee beans and cocoa pods", ratio: 0.8,
+      gallery: []
     },
     {
       slug: "mangrove-monitoring-batam", title: "Mangrove Monitoring, Batam", category: "Field GIS", role: "GIS, field monitoring", year: "2023",
       summary: "Tracking and plotting mangrove planting points with Avenza Maps, building the geodatabase and mapping monitoring results with five community groups for the Peatland and Mangrove Restoration Agency.",
-      cover: "assets/img/ph-mangrove.jpg", coverAlt: "Contour pattern", ratio: 0.8, gallery: []
+      cover: "assets/img/proj-mangrove-monitoring.jpg", coverAlt: "Mangrove seedling in a glass of water", ratio: 0.8,
+      gallery: ["assets/img/proj-mangrove-monitoring-2.jpg"]
     },
     {
       slug: "rdtr-sidemen", title: "Detailed Spatial Plan, Sidemen", category: "Spatial planning", role: "Planning team", year: "2023",
       summary: "Field surveys, measurements and land-cover updates for the Detailed Spatial Plan (RDTR) of Sidemen District, Karangasem, Bali, with the Ministry of Agrarian Affairs and Spatial Planning.",
-      cover: "assets/img/ph-rdtr-sidemen.jpg", coverAlt: "Contour pattern", ratio: 0.8, gallery: []
+      cover: "assets/img/proj-rdtr-sidemen.jpg", coverAlt: "Paper model of terraced rice fields", ratio: 0.8,
+      gallery: ["assets/img/proj-rdtr-sidemen-2.jpg"]
     },
     {
       slug: "osm-route-ops", title: "Route Data Operations", category: "Map operations", role: "Map ops agent", year: "2024",
       summary: "Fixing routing problems in OpenStreetMap data for Braga Technologies with JOSM and QGIS. Up to 300 tickets resolved a day, each one summarised for the team.",
-      cover: "assets/img/ph-osm-ops.jpg", coverAlt: "Contour pattern", ratio: 0.8, gallery: []
+      cover: "assets/img/proj-osm-route-ops.jpg", coverAlt: "Paper map with a red thread tracing a route", ratio: 0.8,
+      gallery: ["assets/img/proj-osm-route-ops-2.jpg"]
     },
     {
       slug: "prompt-engineering-program", title: "Prompt Engineering Program", category: "AI", role: "AI prompt specialist, trainer", year: "2025",
       summary: "Designing and testing prompts for generative AI so outputs are accurate and on-brief, documenting what works, and running hands-on training so teams use AI well and responsibly.",
-      cover: "assets/img/ph-prompt-program.jpg", coverAlt: "Contour pattern", ratio: 0.8, gallery: []
+      cover: "assets/img/proj-prompt-engineering.jpg", coverAlt: "Chrome sphere on a glass block in violet light", ratio: 0.8,
+      gallery: []
     },
     {
       slug: "security-product-suite", title: "Security Product Suite", category: "Product management", role: "Project manager, product documentation", year: "2025",
       summary: "Product planning and documentation for a suite of security-sector platforms at SIBERINDO: requirements, PRDs and delivery coordination between engineering and stakeholders. Client details stay confidential.",
-      cover: "assets/img/ph-security-suite.jpg", coverAlt: "Contour pattern", ratio: 0.8, gallery: []
+      cover: "assets/img/proj-security-product-suite.jpg", coverAlt: "Matte black cube with a circular recess", ratio: 0.8,
+      gallery: ["assets/img/proj-security-product-suite-2.jpg"]
     },
     {
       slug: "ai-language-training", title: "Indonesian Language AI Training", category: "AI", role: "AI trainer", year: "2024",
       summary: "Training AI models at Outlier to use Indonesian precisely and naturally, so responses read like a person wrote them.",
-      cover: "assets/img/ph-ai-training.jpg", coverAlt: "Contour pattern", ratio: 0.8, gallery: []
+      cover: "assets/img/proj-ai-language-training.jpg", coverAlt: "Wooden letterpress blocks beside folded paper", ratio: 0.8,
+      gallery: []
     }
   ]
 };
