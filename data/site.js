@@ -160,8 +160,8 @@ window.SITE = {
 
   /* ---------- CONTACT ---------- */
   contact: {
-    image: "assets/img/zr-contact.jpg",
-    imageAlt: "Detail of a 3D terrain map of the Jatiluhur and Cirata dams",
+    image: "assets/img/contact-stationery.jpg",
+    imageAlt: "Ivory business card for Zidan Ramadan beside an envelope with an orange wax seal",
     lead: "Got a map, a product or an AI idea?\nLet’s talk.",
     // Isi email Anda di sini → tautan besar & form kontak otomatis aktif
     email: "",
