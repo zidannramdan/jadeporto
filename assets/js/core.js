@@ -309,14 +309,20 @@
     const main = doc.createElement("main");
     main.className = "about";
     const rows = (arr) => arr.map((r) => `<div class="dl__row">${r}</div>`).join("");
+    // Setiap baris: array teks; teks terakhir abu-abu jika lebih dari satu (mis. tahun)
+    const row = (r) => (Array.isArray(r) ? r : [r]).map((t, i, a) => `<span${a.length > 1 && i === a.length - 1 ? ' class="muted"' : ""}>${esc(t)}</span>`).join("");
+    // Kompatibel dengan format lama (clients / experience / recognition)
+    const groups = A.groups || [
+      { label: "Clients", rows: A.clients || [] },
+      { label: "Experience", rows: (A.experience || []).map((e) => [e.role, e.place, e.years]) },
+      { label: "Recognition", rows: (A.recognition || []).map((r) => [r.title, r.year]) }
+    ];
     main.innerHTML = `
       <img class="about__portrait fade-up" src="${esc(img(A.portrait, 1024))}" alt="${esc(A.portraitAlt || "")}">
       <div class="about__content">
         <p class="about__lead" data-lines>${esc(A.lead)}</p>
         <div class="dl t12 fade-up" data-delay="400">
-          <div class="dl__label">Clients</div><div class="dl__vals">${rows(A.clients.map(esc))}</div>
-          <div class="dl__label">Experience</div><div class="dl__vals">${rows(A.experience.map((e) => `<span>${esc(e.role)}</span><span>${esc(e.place)}</span><span class="muted">${esc(e.years)}</span>`))}</div>
-          <div class="dl__label">Recognition</div><div class="dl__vals">${rows(A.recognition.map((r) => `<span>${esc(r.title)}</span><span class="muted">${esc(r.year)}</span>`))}</div>
+          ${groups.map((g) => `<div class="dl__label">${esc(g.label)}</div><div class="dl__vals">${rows(g.rows.map(row))}</div>`).join("")}
           <div class="dl__label">Social</div><div class="dl__vals">${rows(S.socials.map((s) => `<a class="link-fade" href="${esc(s.url)}"${ext(s.url)}>${esc(s.label)}</a>`))}</div>
         </div>
       </div>`;
@@ -365,9 +371,10 @@
       <div class="contact__left">
         <p class="contact__lead" data-lines>${esc(C.lead)}</p>
         <div class="contact__details t12 fade-up" data-delay="350">${details}</div>
-        <a class="contact__email link-fade fade-up" data-delay="450" href="mailto:${esc(C.email)}">${esc(C.email)}</a>
+        ${C.email ? `<a class="contact__email link-fade fade-up" data-delay="450" href="mailto:${esc(C.email)}">${esc(C.email)}</a>`
+          : C.primaryLink ? `<a class="contact__email link-fade fade-up" data-delay="450" href="${esc(C.primaryLink.url)}"${ext(C.primaryLink.url)}>${esc(C.primaryLink.label)}</a>` : ""}
       </div>
-      <form class="contact__form t12 fade-up" data-delay="300" novalidate>
+      <form class="contact__form t12 fade-up" data-delay="300" novalidate${!C.email && !F.action ? " hidden" : ""}>
         ${F.fields.map((f) => `
           <div class="field"><label for="f-${esc(f.name)}">${esc(f.label)}</label>
           ${f.type === "textarea" ? `<textarea id="f-${esc(f.name)}" name="${esc(f.name)}" placeholder="${esc(f.placeholder)}"></textarea>` : `<input id="f-${esc(f.name)}" name="${esc(f.name)}" type="${esc(f.type)}" placeholder="${esc(f.placeholder)}" ${f.type === "email" ? 'autocomplete="email"' : ""}>`}
