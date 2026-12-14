@@ -142,8 +142,9 @@ p, h1, h2, h3 { margin: 0; font-weight: inherit; }
 .intro__orbit { position: absolute; inset: 0; }
 .intro__item {
   position: absolute; left: 50%; top: 50%;
-  width: 12vmin; height: 15vmin;
-  margin: -7.5vmin 0 0 -6vmin;
+  /* sama dengan rasio cover proyek (1024 / 688) supaya gambar tidak terpotong */
+  width: 16vmin; height: 10.75vmin;
+  margin: -5.375vmin 0 0 -8vmin;
   object-fit: cover;
   opacity: 0;
   transition: opacity .5s ease;
