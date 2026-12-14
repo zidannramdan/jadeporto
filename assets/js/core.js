@@ -43,8 +43,10 @@
 
   /* ---------------- NAV ---------------- */
   function renderNav() {
-    const current = (location.pathname.split("/").pop() || "index.html").toLowerCase();
-    const isActive = (href) => href.toLowerCase() === current || (page === "project" && /work/.test(href));
+    // cocok untuk "work.html" (lokal) maupun "/work" (URL bersih di Vercel)
+    const norm = (p) => (p.split("/").pop() || "index").toLowerCase().replace(/\.html$/, "") || "index";
+    const current = norm(location.pathname);
+    const isActive = (href) => norm(href) === current || (page === "project" && /work/.test(href));
     const links = S.nav.map((n) => `<a class="link-fade${isActive(n.href) ? " is-active" : ""}" href="${esc(n.href)}">${esc(n.label)}</a>`).join("");
     const socials = S.socials.map((s) => `<a class="link-fade" href="${esc(s.url)}"${ext(s.url)}>${esc(s.short)}</a>`).join("");
 
