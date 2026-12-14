@@ -231,7 +231,7 @@ body.page-home { overflow: hidden; height: 100svh; overscroll-behavior: none; }
 
 .home-lead {
   position: fixed; left: var(--pad); top: 140px; z-index: 5;
-  width: 400px;
+  width: 420px;
   font-size: 24px; font-weight: 400; letter-spacing: -0.01em; line-height: 1.05;
   color: #fff; mix-blend-mode: difference; pointer-events: none;
 }
@@ -287,7 +287,7 @@ body.page-work { overflow: hidden; height: 100svh; }
   display: flex; flex-direction: column; justify-content: flex-end;
 }
 .about__portrait { position: absolute; top: 88px; right: 0; width: 28vw; aspect-ratio: 1; object-fit: cover; background: #f0f0f0; }
-.about__content { width: 560px; max-width: 100%; }
+.about__content { width: 640px; max-width: 100%; }
 .about__lead { font-size: 24px; font-weight: 400; letter-spacing: -0.01em; line-height: 1.05; width: 520px; max-width: 100%; margin-bottom: 39px; }
 .dl { display: grid; grid-template-columns: 184px 1fr; row-gap: 20px; }
 .dl__label { color: var(--muted); }
@@ -382,7 +382,7 @@ body.page-work { overflow: hidden; height: 100svh; }
 .case__next:hover img { opacity: .8; }
 .case__gallery { flex: 1; margin-left: calc(46.25vw - 440px); padding-top: 104px; padding-bottom: 40px; }
 .case__slot { height: 61.25vw; display: flex; align-items: center; justify-content: center; }
-.case__img { width: 48vw; aspect-ratio: 4 / 5; object-fit: cover; background: #f0f0f0; will-change: transform; transform-origin: center; }
+.case__img { width: auto; height: auto; max-width: 48vw; max-height: 56vw; background: #f0f0f0; will-change: transform; transform-origin: center; }
 .case-footer {
   padding: 0 var(--pad) 24px;
   display: grid; grid-template-columns: repeat(3, 1fr); color: var(--muted);
@@ -391,7 +391,7 @@ body.page-work { overflow: hidden; height: 100svh; }
   .case__info { width: 360px; }
   .case__gallery { margin-left: 0; }
   .case__slot { height: auto; padding: 24px 0; }
-  .case__img { width: calc(100vw - 360px - 64px); transform: none !important; }
+  .case__img { max-width: calc(100vw - 360px - 64px); max-height: none; transform: none !important; }
 }
 @media (max-width: 809px) {
   .case { flex-direction: column; }
@@ -399,6 +399,8 @@ body.page-work { overflow: hidden; height: 100svh; }
   .case__facts { grid-template-columns: 110px 1fr; }
   .case__next { margin-top: 40px; }
   .case__gallery { padding: 0 16px 24px; }
-  .case__img { width: 100%; }
+  .case__img { max-width: 100%; }
   .case-footer { grid-template-columns: 1fr; gap: 6px; padding: 24px 16px; }
 }
+
+.contact__form[hidden] { display: none; }
