@@ -88,4 +88,4 @@ Agar pesan terkirim langsung, buat form gratis di Formspree (formspree.io) lalu 
 
 ## Catatan
 - Konten (nama Theo Nolan, proyek, foto) adalah isi contoh dari template, jadi ganti dengan milik Anda.
-- Kredit desainer template asli ("Designed by ASTRO") ada di `footer.credit`. Set ke `null` bila tidak ingin ditampilkan.
+- Tautan kecil di pojok kanan footer diatur di `footer.credit` (saat ini `null`, jadi tidak ditampilkan).
