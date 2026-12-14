@@ -4,8 +4,9 @@
    menyentuh HTML/CSS/JS lain untuk mengganti konten.
 
    Gambar: boleh URL (https://...) atau path lokal, mis. "assets/img/foto.jpg".
-   File "assets/img/proj-*.jpg" adalah ilustrasi still life (dibuat dengan
-   Higgsfield) — boleh diganti dengan dokumentasi proyek asli kapan saja.
+   Cover proyek ("mock-*.jpg" dan "wide-*.jpg", 1024x688) dibuat dengan
+   Higgsfield. Semua cover sengaja berukuran sama (rasio 1024 / 688) supaya
+   kartu di Home tidak memotong gambar. Ganti dengan gambar berasio sama.
    ===================================================================== */
 
 window.SITE = {
@@ -58,12 +59,12 @@ window.SITE = {
     oncePerSession: true,
     duration: 2.2,
     items: [
-      { title: "CorrelActIQ Product Brochure", image: "assets/img/correlactiq-brief.jpg" },
-      { title: "Jakarta Population Density", image: "assets/img/zr-population-density.jpg" },
-      { title: "Jatiluhur & Cirata Dam 3D",  image: "assets/img/zr-hometown-microworld.jpg" },
-      { title: "Jakarta Built-up Land",      image: "assets/img/zr-jakarta-built-up.jpg" },
-      { title: "Prompt Engineering Program", image: "assets/img/proj-prompt-engineering.jpg" },
-      { title: "Mangrove Monitoring",        image: "assets/img/proj-mangrove-monitoring.jpg" }
+      { title: "CorrelActIQ Product Brochure", image: "assets/img/mock-correlactiq-brochure.jpg" },
+      { title: "Jakarta Population Density", image: "assets/img/mock-population-density.jpg" },
+      { title: "Jatiluhur & Cirata Dam 3D",  image: "assets/img/mock-jatiluhur-cirata.jpg" },
+      { title: "Jakarta Built-up Land",      image: "assets/img/mock-jakarta-built-up.jpg" },
+      { title: "Prompt Engineering Program", image: "assets/img/wide-prompt-engineering.jpg" },
+      { title: "Mangrove Monitoring",        image: "assets/img/wide-mangrove-monitoring.jpg" }
     ]
   },
 
@@ -79,7 +80,7 @@ window.SITE = {
            "security-product-suite", "socio-economic-status-map", "plantation-commodities",
            "rdtr-sidemen", "osm-route-ops"],
     ringSettings: {
-      cards: 18, cardWidth: 400, cardHeight: 280, corners: 0, gap: 72, depth: 50,
+      cards: 18, cardWidth: 417, cardHeight: 280, corners: 0, gap: 72, depth: 50,
       motion: "push", speed: 1, scrollTurn: true,
       sound: true, tone: "dial", volume: 60, edgeBlur: 64
     }
@@ -195,83 +196,83 @@ window.SITE = {
     {
       slug: "correlactiq-brochure", title: "CorrelActIQ Product Brochure", category: "Product communication", role: "Content structure, prompt design and visual direction", year: "2026",
       summary: "How do you introduce an intelligence platform to an executive audience? I organised the English brochure around four questions: what the product does, which features matter, how the technology fits together and how a team would use it. I paired each page brief with a wireframe, then directed a second visual pass using a design reference. The deliverable was four separate landscape pages for review.",
-      cover: "assets/img/correlactiq-brief.jpg", coverAlt: "Editorial project card listing the four sections of the CorrelActIQ brochure", ratio: 1200 / 840, gallery: []
+      cover: "assets/img/mock-correlactiq-brochure.jpg", coverAlt: "Mockup of the CorrelActIQ brochure, closed cover beside an open spread", ratio: 1024 / 688, gallery: ["assets/img/correlactiq-brief.jpg"]
     },
     {
       slug: "maintenance-report-template", title: "Maintenance Report Template", category: "Technical documentation", role: "Report structure and template adaptation", year: "2026",
       summary: "A transformer maintenance team needed a Word report it could reuse after each visit. I adapted a reference report to the company’s identity, reserved spaces for inspection photos and organised the test forms and laboratory attachments. Staff can fill in the site details, add their own photographs and attach the results for that transformer.",
-      cover: "assets/img/maintenance-report-brief.jpg", coverAlt: "Editorial project card outlining the sections of a maintenance report", ratio: 1200 / 840, gallery: []
+      cover: "assets/img/mock-maintenance-report.jpg", coverAlt: "Mockup of a bound maintenance report with inspection photos and a test results table", ratio: 1024 / 688, gallery: ["assets/img/maintenance-report-brief.jpg"]
     },
     {
       slug: "jakarta-population-density", title: "Jakarta Population Density", category: "Cartography", role: "GIS analysis, cartography", year: "2023",
       summary: "Population density in DKI Jakarta from 2015 to 2018, read against the Normalized Difference Built-up Index. Density fell as built-up land shrank, showing how population and land use move together.",
-      cover: "assets/img/zr-population-density.jpg", coverAlt: "Map of population density in DKI Jakarta, 2015 and 2018", ratio: 1280 / 904,
-      gallery: ["assets/img/zr-population-2015.jpg", "assets/img/zr-population-2018.jpg", "assets/img/zr-population-ndbi.jpg"]
+      cover: "assets/img/mock-population-density.jpg", coverAlt: "Population density map of Jakarta printed as a framed poster", ratio: 1024 / 688,
+      gallery: ["assets/img/zr-population-density.jpg", "assets/img/zr-population-2015.jpg", "assets/img/zr-population-2018.jpg", "assets/img/zr-population-ndbi.jpg"]
     },
     {
       slug: "jatiluhur-cirata-3d", title: "Jatiluhur & Cirata Dam 3D", category: "3D mapping", role: "3D modelling, cartography", year: "2022",
       summary: "A 3D “hometown microworld” of the Jatiluhur and Cirata dams in West Java, built from terrain data in ArcGIS Pro.",
-      cover: "assets/img/zr-hometown-microworld.jpg", coverAlt: "3D terrain map of the Jatiluhur and Cirata dams", ratio: 1280 / 904,
-      gallery: ["assets/img/zr-jatiluhur-detail.jpg"]
+      cover: "assets/img/mock-jatiluhur-cirata.jpg", coverAlt: "3D terrain map of the Jatiluhur and Cirata dams printed and clipped to a wall", ratio: 1024 / 688,
+      gallery: ["assets/img/zr-hometown-microworld.jpg", "assets/img/zr-jatiluhur-detail.jpg"]
     },
     {
       slug: "jakarta-built-up-land", title: "Jakarta Built-up Land", category: "Remote sensing", role: "Remote sensing, cartography", year: "2022",
       summary: "Built-up land in Jakarta mapped with supervised classification (maximum likelihood) on satellite imagery, finished with a globe index map in ArcGIS Pro.",
-      cover: "assets/img/zr-jakarta-built-up.jpg", coverAlt: "Map of built-up land in DKI Jakarta", ratio: 1280 / 1810,
-      gallery: ["assets/img/zr-built-up-map.jpg", "assets/img/zr-built-up-header.jpg"]
+      cover: "assets/img/mock-jakarta-built-up.jpg", coverAlt: "Built-up land map of Jakarta in a black frame above a stone bench", ratio: 1024 / 688,
+      gallery: ["assets/img/zr-jakarta-built-up.jpg", "assets/img/zr-built-up-map.jpg", "assets/img/zr-built-up-header.jpg"]
     },
     {
       slug: "west-java-poverty-model", title: "West Java Poverty Model", category: "Spatial modelling", role: "GIS analyst", year: "2024",
       summary: "A spatial model of poverty in West Java built at MAPID from big data and remote sensing products, to show where support is needed most.",
-      cover: "assets/img/proj-west-java-poverty-model.jpg", coverAlt: "Layered paper contour model in sage and cream", ratio: 0.8,
+      cover: "assets/img/wide-west-java-poverty-model.jpg", coverAlt: "Layered paper contour model in sage and cream", ratio: 1024 / 688,
       gallery: ["assets/img/proj-west-java-poverty-model-2.jpg"]
     },
     {
       slug: "socio-economic-status-map", title: "Socio-Economic Status Map", category: "Geodata", role: "GIS analyst", year: "2024",
       summary: "A GEODATA MAPID layer that presents socio-economic status across regions, built on more than 50,000 cleaned points of interest and modelled spatial data.",
-      cover: "assets/img/proj-socio-economic-status.jpg", coverAlt: "Grid of ceramic tiles graded from sand to terracotta", ratio: 0.8,
+      cover: "assets/img/wide-socio-economic-status.jpg", coverAlt: "Grid of ceramic tiles graded from sand to terracotta", ratio: 1024 / 688,
       gallery: ["assets/img/proj-socio-economic-status-2.jpg"]
     },
     {
       slug: "plantation-commodities", title: "Plantation Commodities", category: "Thematic map", role: "GIS analyst, cartography", year: "2024",
       summary: "A thematic map of how plantation commodities are distributed across Indonesia, made at MAPID.",
-      cover: "assets/img/proj-plantation-commodities.jpg", coverAlt: "Palm frond, coffee beans and cocoa pods", ratio: 0.8,
+      cover: "assets/img/wide-plantation-commodities.jpg", coverAlt: "Palm frond, coffee beans and cocoa pods", ratio: 1024 / 688,
       gallery: []
     },
     {
       slug: "mangrove-monitoring-batam", title: "Mangrove Monitoring, Batam", category: "Field GIS", role: "GIS, field monitoring", year: "2023",
       summary: "Tracking and plotting mangrove planting points with Avenza Maps, building the geodatabase and mapping monitoring results with five community groups for the Peatland and Mangrove Restoration Agency.",
-      cover: "assets/img/proj-mangrove-monitoring.jpg", coverAlt: "Mangrove seedling in a glass of water", ratio: 0.8,
+      cover: "assets/img/wide-mangrove-monitoring.jpg", coverAlt: "Mangrove seedling in a glass of water", ratio: 1024 / 688,
       gallery: ["assets/img/proj-mangrove-monitoring-2.jpg"]
     },
     {
       slug: "rdtr-sidemen", title: "Detailed Spatial Plan, Sidemen", category: "Spatial planning", role: "Planning team", year: "2023",
       summary: "Field surveys, measurements and land-cover updates for the Detailed Spatial Plan (RDTR) of Sidemen District, Karangasem, Bali, with the Ministry of Agrarian Affairs and Spatial Planning.",
-      cover: "assets/img/proj-rdtr-sidemen.jpg", coverAlt: "Paper model of terraced rice fields", ratio: 0.8,
+      cover: "assets/img/wide-rdtr-sidemen.jpg", coverAlt: "Paper model of terraced rice fields", ratio: 1024 / 688,
       gallery: ["assets/img/proj-rdtr-sidemen-2.jpg"]
     },
     {
       slug: "osm-route-ops", title: "Route Data Operations", category: "Map operations", role: "Map ops agent", year: "2024",
       summary: "Fixing routing problems in OpenStreetMap data for Braga Technologies with JOSM and QGIS. Up to 300 tickets resolved a day, each one summarised for the team.",
-      cover: "assets/img/proj-osm-route-ops.jpg", coverAlt: "Paper map with a red thread tracing a route", ratio: 0.8,
+      cover: "assets/img/wide-osm-route-ops.jpg", coverAlt: "Paper map with a red thread tracing a route", ratio: 1024 / 688,
       gallery: ["assets/img/proj-osm-route-ops-2.jpg"]
     },
     {
       slug: "prompt-engineering-program", title: "Prompt Engineering Program", category: "AI", role: "AI prompt specialist, trainer", year: "2025",
       summary: "Designing and testing prompts for generative AI so outputs are accurate and on-brief, documenting what works, and running hands-on training so teams use AI well and responsibly.",
-      cover: "assets/img/proj-prompt-engineering.jpg", coverAlt: "Chrome sphere on a glass block in violet light", ratio: 0.8,
+      cover: "assets/img/wide-prompt-engineering.jpg", coverAlt: "Chrome sphere on a glass block in violet light", ratio: 1024 / 688,
       gallery: []
     },
     {
       slug: "security-product-suite", title: "Security Product Suite", category: "Product management", role: "Project manager, product documentation", year: "2025",
       summary: "Product planning and documentation for a suite of security-sector platforms at SIBERINDO: requirements, PRDs and delivery coordination between engineering and stakeholders. Client details stay confidential.",
-      cover: "assets/img/proj-security-product-suite.jpg", coverAlt: "Matte black cube with a circular recess", ratio: 0.8,
+      cover: "assets/img/wide-security-product-suite.jpg", coverAlt: "Matte black cube with a circular recess", ratio: 1024 / 688,
       gallery: ["assets/img/proj-security-product-suite-2.jpg"]
     },
     {
       slug: "ai-language-training", title: "Indonesian Language AI Training", category: "AI", role: "AI trainer", year: "2024",
       summary: "Training AI models at Outlier to use Indonesian precisely and naturally, so responses read like a person wrote them.",
-      cover: "assets/img/proj-ai-language-training.jpg", coverAlt: "Wooden letterpress blocks beside folded paper", ratio: 0.8,
+      cover: "assets/img/wide-ai-language-training.jpg", coverAlt: "Wooden letterpress blocks beside folded paper", ratio: 1024 / 688,
       gallery: []
     }
   ]
