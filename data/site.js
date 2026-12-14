@@ -49,8 +49,8 @@ window.SITE = {
     imprint: null,
     note: "Based in Jakarta",
     noteProject: "GIS & AI Specialist",
-    // Kredit desainer template asli. Set ke null jika tidak ingin ditampilkan.
-    credit: { label: "Designed by ASTRO", url: "https://x.com/KJurabaev" }
+    // Tautan kecil di pojok kanan footer, mis. { label: "...", url: "https://..." }. null = tidak ditampilkan.
+    credit: null
   },
 
   /* ---------- Intro loader (counter 000 → 100) ---------- */
