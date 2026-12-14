@@ -1,0 +1,5 @@
+.DS_Store
+*.zip
+data/site.backup.js
+node_modules/
+.vercel
