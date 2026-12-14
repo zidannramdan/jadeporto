@@ -133,28 +133,28 @@ window.SITE = {
     title: "THINGS I’M GOOD AT",
     items: [
       { title: "Product Communication & Technical Documentation", images: [
-        "assets/img/correlactiq-brief.jpg",
-        "assets/img/maintenance-report-brief.jpg"] },
+        "assets/img/mock-correlactiq-brochure.jpg",
+        "assets/img/mock-maintenance-report.jpg"] },
       { title: "GIS & Cartography", images: [
-        "assets/img/zr-population-density.jpg",
-        "assets/img/zr-jakarta-built-up.jpg",
-        "assets/img/zr-jatiluhur-detail.jpg",
-        "assets/img/zr-population-2018.jpg"] },
+        "assets/img/mock-population-density.jpg",
+        "assets/img/mock-jakarta-built-up.jpg",
+        "assets/img/mock-jatiluhur-cirata.jpg",
+        "assets/img/wide-plantation-commodities.jpg"] },
       { title: "Spatial Analysis & Remote Sensing", images: [
-        "assets/img/zr-built-up-map.jpg",
-        "assets/img/zr-population-ndbi.jpg",
-        "assets/img/proj-west-java-poverty-model.jpg",
-        "assets/img/proj-socio-economic-status.jpg"] },
+        "assets/img/wide-west-java-poverty-model.jpg",
+        "assets/img/wide-socio-economic-status.jpg",
+        "assets/img/mock-jakarta-built-up.jpg",
+        "assets/img/wide-mangrove-monitoring.jpg"] },
       { title: "AI Prompt Engineering", images: [
-        "assets/img/proj-prompt-engineering.jpg",
-        "assets/img/proj-ai-language-training.jpg",
-        "assets/img/proj-security-product-suite.jpg",
-        "assets/img/proj-osm-route-ops.jpg"] },
+        "assets/img/wide-prompt-engineering.jpg",
+        "assets/img/wide-ai-language-training.jpg",
+        "assets/img/wide-osm-route-ops.jpg",
+        "assets/img/wide-security-product-suite.jpg"] },
       { title: "Project Management & Training", images: [
-        "assets/img/proj-security-product-suite-2.jpg",
-        "assets/img/proj-mangrove-monitoring.jpg",
-        "assets/img/proj-rdtr-sidemen.jpg",
-        "assets/img/proj-plantation-commodities.jpg"] }
+        "assets/img/wide-security-product-suite.jpg",
+        "assets/img/wide-rdtr-sidemen.jpg",
+        "assets/img/wide-mangrove-monitoring.jpg",
+        "assets/img/mock-maintenance-report.jpg"] }
     ]
   },
 
